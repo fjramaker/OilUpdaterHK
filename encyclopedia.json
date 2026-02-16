@@ -101,7 +101,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/cinnamon-bark-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-cinnamon-bark-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-cinnamon-bark-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hb2/h1c/30099208208414/Cinnamon%20Bark%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -203,7 +204,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/citronella-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-citronella-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-citronella-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hd6/h52/30123691606046/Citronella%20Preview%20Link.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -305,7 +307,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/clary-sage-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-clary-sage-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-clary-sage-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hae/hac/30112978468894/Clary-Sage-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -412,7 +415,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/clove-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-clove-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-clove-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hbb/ha8/29721219137566/Clove%20Product%20Page%20Images.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -512,7 +516,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/copaiba-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-copaiba.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-copaiba.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h5c/hc0/29791882346526/Preview_Copaiba.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -613,7 +618,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/coriander-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-coriander-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-coriander-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h77/h9c/30179414736926/Coriander-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -715,7 +721,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/cypress-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-cypress-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-cypress-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h94/h0e/30179411066910/Cypress-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -822,7 +829,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/eucalyptus-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-eucalyptus-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-eucalyptus-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h42/h16/28612829085726/625x325_15ml_60218408_eucalyptus_blend_us_en_web.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -924,7 +932,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/fennel-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-fennel-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-fennel-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1020,7 +1029,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/fractionated-coconut-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-fractionated-coconut-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-fractionated-coconut-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1127,7 +1137,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/frankincense-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/he9/he2/29419438866462/Preview%20Images_Frankincense.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1234,7 +1245,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/geranium-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-geranium-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-geranium-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hd5/h55/30123691540510/Geranium-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1336,7 +1348,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/ginger-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-ginger-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-ginger-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h4e/h40/30048914931742/Preview_Ginger.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1438,7 +1451,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/grapefruit-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-grapefruit-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-grapefruit-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h9c/ha9/30112978534430/Grapefruit-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1539,7 +1553,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/green-mandarin-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-green-mandarin-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-green-mandarin-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1641,7 +1656,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/helichrysum-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-helichrysum-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-helichrysum-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h62/haf/30179394486302/Helichrysum%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1748,7 +1764,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/juniper-berry-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-juniper-berry-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-juniper-berry-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/haf/h5e/30177362608158/Juniper%20Berry%20Preview%20Link-02.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1849,7 +1866,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/oregano-touch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-oregano-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-oregano-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -1950,7 +1968,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/peppermint-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2058,7 +2077,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/rescuer-soothing-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-rescuer.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-rescuer.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2159,7 +2179,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/rose-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-rose-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-rose-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2262,7 +2283,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/steady-grounding-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-steady.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-steady.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2366,7 +2388,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/stronger-protective-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-stronger.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-stronger.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2467,7 +2490,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/arborvitae-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-arborvitae-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-arborvitae-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h67/h26/29899665145886/Arborvitae-Preview.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2568,7 +2592,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/basil-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-basil-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-basil-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h03/h36/29912140316702/Basil-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2670,7 +2695,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/bergamot-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-bergamot-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-bergamot-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h46/hd1/29906269798430/Bergamot-Preview.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2772,7 +2798,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/black-pepper-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-black-pepper-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-black-pepper-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h02/h05/29920037044254/Black%20Pepper%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2874,7 +2901,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/black-spruce-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-black-spruce-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-black-spruce-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hd5/h60/29920036192286/Black%20Spruce%20Preview%20Link-02.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -2975,7 +3003,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/blue-tansy-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-blue-tansy.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-blue-tansy.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h37/h46/29996876136478/Blue-Tansy-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3077,7 +3106,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/cedarwood-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-cedarwood-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-cedarwood-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h71/h20/30099208339486/Cedarwood-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3179,7 +3209,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/cilantro-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-cilantro-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-cilantro-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/he3/h7f/30099209027614/Cilantro%20Preview%20Link.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3281,7 +3312,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lemon-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hfb/hbd/29419439521822/Preview%20Images_Lemon.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3388,7 +3420,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lemongrass-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemongrass.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemongrass.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h02/h9f/30179406577694/Lemongrass-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3489,7 +3522,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lemon-eucalyptus-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-eucalyptus-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-eucalyptus-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h9b/h03/30168914001950/Lemon%20Eucalyptus%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3591,7 +3625,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lime-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lime-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lime-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h86/h5a/30177362771998/Lime%20Preview%20Link-03.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3693,7 +3728,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/litsea-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-litsea-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-litsea-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3800,7 +3836,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/marjoram-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-marjoram-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-marjoram-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf5/h24/30193752604702/Marjoram-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -3902,7 +3939,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/melissa-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-melissa-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-melissa-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/ha9/h82/30139547156510/Melissa-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4009,7 +4047,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/myrrh-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-myrrh-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-myrrh-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h03/h37/29914297892894/Myrrh%205mL%20and%2015mL_15mL%20preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4115,7 +4154,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/oregano-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-oregano-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-oregano-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf1/h8a/29747346014238/Oregano-Preview.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4217,7 +4257,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/patchouli-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-patchouli-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-patchouli-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h7c/hce/30209450049566/Patchouli-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4323,7 +4364,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/peppermint-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h9d/hd1/29419441979422/Preview%20Images_Peppermint.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4425,7 +4467,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/petitgrain-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-petitgrain-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-petitgrain-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h74/hdc/30209450475550/Petitgrain-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4527,7 +4570,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/pink-pepper-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-pink-pepper.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-pink-pepper.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4629,7 +4673,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/roman-chamomile-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-roman-chamomile-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-roman-chamomile-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h34/h98/29964695830558/Roman%20Chamomile%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4731,7 +4776,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/rose-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-rose-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-rose-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hb3/hfc/30225238982686/Rose%20Product%20Page_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4833,7 +4879,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/rosemary-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-rosemary-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-rosemary-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h24/h9f/29721235652638/Rosemary%20Product%20Page%20Images_1.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -4935,7 +4982,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/sandalwood-hawaiian-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-sandalwood-hawaiian-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-sandalwood-hawaiian-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5037,7 +5085,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/siberian-fir-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-siberian-fir.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-siberian-fir.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hb6/h25/30193752670238/Siberian-Fir-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5139,7 +5188,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/spanish-sage-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/spanish-sage-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/spanish-sage-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h05/h51/28612658561054/625x325_15ml_60222270_spanish_sage_us_en_web.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5240,7 +5290,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/spearmint-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-spearmint-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-spearmint-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/he9/hc4/30245465522206/Spearmint-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5342,7 +5393,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tangerine-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-tangerine-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-tangerine-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h3a/h35/30099208962078/Tangerine%20Preview%20Link-02.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5444,7 +5496,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tea-tree-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-tea-tree-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-tea-tree-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5550,7 +5603,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/thyme-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-thyme-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-thyme-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h57/he8/30234613284894/Thyme%20Preview%20Link.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5657,7 +5711,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tulsi-holy-basil-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/tulsi-holy-basil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/tulsi-holy-basil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5763,7 +5818,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/turmeric-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-turmeric-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-turmeric-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5865,7 +5921,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/vetiver-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-vetiver-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-vetiver-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h0d/h15/30179411230750/Vetiver-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -5972,7 +6029,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/wild-orange-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-wild-orange-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-wild-orange-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h64/h10/29419444011038/Preview%20Images_Wild%20Orange.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6072,7 +6130,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/wintergreen-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-wintergreen-nepalese-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-wintergreen-nepalese-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h65/h51/30289849286686/Wintergreen-Preview.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6174,7 +6233,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/yarrow-pom-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-yarrow-pom.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-yarrow-pom.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6276,7 +6336,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/ylang-ylang-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-ylang-ylang-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-ylang-ylang-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/he8/hb2/30289819697182/Ylang%20Ylang%20Product%20Page%20Images_preview%20link%20image.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6383,7 +6444,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/adaptiv-oil-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6487,7 +6549,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/air-repair-oil",
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6593,7 +6656,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/aromatouch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-aromatouch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-aromatouch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6697,7 +6761,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/balance-grounding-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-balance-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-balance-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6800,7 +6865,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/breathe-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -6906,7 +6972,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/citrus-bliss-invigorating-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-citrus-bliss-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-citrus-bliss-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7015,7 +7082,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/clary-calm-roll-on",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-clarycalm-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-clarycalm-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7121,7 +7189,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/deep-blue-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7227,7 +7296,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/digestzen-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7333,7 +7403,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/forgive-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-forgive-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-forgive-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7435,7 +7506,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/hd-clear-roll-on",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-hd-clear-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-hd-clear-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7540,7 +7612,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/intune-focusing-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-intune-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-intune-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7649,7 +7722,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/metapwr-metabolic-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/metapwr-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/metapwr-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7753,7 +7827,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7861,7 +7936,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/pasttense-tension-blend-roll-on",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-pasttense-essential-oil-blend-15mL.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-pasttense-essential-oil-blend-15mL.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -7963,7 +8039,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/purify-cleansing-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-purify-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-purify-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8067,7 +8144,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/salubelle-essential-blend",
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8173,7 +8251,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/serenity-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-serenity-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-serenity-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8279,7 +8358,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/terrashield-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/terrashield-15-30-ml.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/terrashield-15-30-ml.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8388,7 +8468,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/zendocrine-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-zendocrine-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-zendocrine-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8494,7 +8575,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/adaptiv-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8593,7 +8675,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/brave-courage-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-brave.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-brave.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8699,7 +8782,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/breathe-touch-roll-on",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8802,7 +8886,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/calmer-restful-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-calmer.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-calmer.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -8908,7 +8993,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/digestzen-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9010,7 +9096,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/frankincense-touch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9112,7 +9199,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/helichrysum-touch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-helichrysum-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-helichrysum-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9216,7 +9304,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/hope-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-hope-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-hope-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9317,7 +9406,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/jasmine-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-jasmine-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-jasmine-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9418,7 +9508,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lavender-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lavender-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lavender-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9519,7 +9610,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/magnolia-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-magnolia-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-magnolia-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9621,7 +9713,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/neroli-touch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-neroli-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-neroli-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9725,7 +9818,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-touch-essential-oil-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-touch-essential-oil-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9831,7 +9925,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tamer-digestive-blend",
-      "PIP": "https://media.doterra.com/us/en/pips/tamer-digestive-blend.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/tamer-digestive-blend.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -9931,7 +10026,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tea-tree-touch-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-tea-tree-touch-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-tea-tree-touch-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10036,7 +10132,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/thinker-focus-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-thinker.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-thinker.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10142,7 +10239,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/whisper-touch",
-      "PIP": "https://media.doterra.com/us/en/pips/whisper-touch.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/whisper-touch.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10244,7 +10342,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/alpha-crs-plus",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-alpha-crs-plus.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-alpha-crs-plus.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10349,7 +10448,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/microplex-vmz",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-microplex-vmz.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-microplex-vmz.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10458,7 +10558,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/vmg-plus",
-      "PIP": "https://media.doterra.com/us/en/pips/vmg.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/vmg.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10560,7 +10661,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/eomega-plus-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/eo-mega-oil-omega-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/eo-mega-oil-omega-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10661,7 +10763,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/pb-restore",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-pb-restore-probiome-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-pb-restore-probiome-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hb1/h5d/29791891259422/Preview_PB-Restore.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10764,7 +10867,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/adaptiv-capsules",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-essential-oil-blend-capsules.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-adaptiv-essential-oil-blend-capsules.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10861,7 +10965,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/bone-nutrient",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-bone-nutrient-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-bone-nutrient-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -10961,7 +11066,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/copaiba-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-copaiba-oil-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-copaiba-oil-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hee/h7c/30384239607838/Copaiba%20Softgels%20Preview%20Link.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11067,7 +11173,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/ddr-prime-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-ddr-prime-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-ddr-prime-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h35/hf0/30647958667294/900x600-ddr-prime-preview-image.jfif"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11169,7 +11276,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/deep-blue-polyphenol-complex",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-polyphenol-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-polyphenol-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hc4/hc6/30745134792734/Deep%20Blue%203x2%20Preview%20Image%20%282%29.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11275,7 +11383,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/digestzen-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-digestzen-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11375,7 +11484,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/frankincense-boswellic-acid-complex",
-      "PIP": "https://media.doterra.com/us/en/pips/frankincense-boswellic-acid-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/frankincense-boswellic-acid-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h68/he8/30633132752926/600x400-frankincense-complex-preview.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11479,7 +11589,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11580,7 +11691,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/pb-assist-probiome-gut-complex",
-      "PIP": "https://media.doterra.com/us/en/pips/pb-assist-probiome-gut-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/pb-assist-probiome-gut-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11681,7 +11793,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/peppermint-beadlet",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-beadlet.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-beadlet.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11783,7 +11896,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/phytoestrogen",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-phytoestrogen-lifetime-complex.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-phytoestrogen-lifetime-complex.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11880,7 +11994,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/serenity-restful-complex-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/serenity-restful-complex-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/serenity-restful-complex-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -11978,7 +12093,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/terrazyme-digestive-enzyme-complex",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-terrazyme.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-terrazyme.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12075,7 +12191,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/triease-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-triease-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-triease-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12176,7 +12293,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/turmeric-dual-chamber-capsules",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-turmeric-dual-chamber-capsules.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-turmeric-dual-chamber-capsules.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12277,7 +12395,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/yarrow-pom-cellular-beauty-capsules",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-yarrow-pomegranate-essential-oil-blend-capsules.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-yarrow-pomegranate-essential-oil-blend-capsules.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12381,7 +12500,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/zendocrine-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-zendocrine-softgels.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-zendocrine-softgels.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12482,7 +12602,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/ginger-drops",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-ginger-drops.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-ginger-drops.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12581,7 +12702,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-protecting-throat-drops",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-throat-drops.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-throat-drops.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12676,7 +12798,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/fiber",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-fiber.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-fiber.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hea/hac/30363109752862/600x400-fiber-doterra-social-2024.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12779,7 +12902,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/breathe-vapor-stick",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-vapor-stick.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-breathe-vapor-stick.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12881,7 +13005,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/correct-x-essential-ointment",
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -12986,7 +13111,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/deep-blue-rub",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-rub.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-deep-blue-rub.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hfb/h78/29419437850654/Preview%20Images_Deep%20Blue%20Rub.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13091,7 +13217,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/deep-blue-stick",
-      "PIP": "https://media.doterra.com/us/en/pips/deep-blue-stick.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/deep-blue-stick.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h64/hc7/29419438047262/Preview%20Images_Deep%20Blue%20Stick.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13193,7 +13320,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/anti-aging-eye-cream",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-anti-aging-eye-cream.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-anti-aging-eye-cream.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13289,7 +13417,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/hydrating-cream",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-essential-skin-care-hydrating-cream.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-essential-skin-care-hydrating-cream.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/images/hea/hc0/14563627925534.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13390,7 +13519,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/hd-clear-facial-lotion",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-hd-clear-facial-lotion.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-hd-clear-facial-lotion.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13494,7 +13624,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/verage-cleanser",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-cleanser.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-cleanser.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13598,7 +13729,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/verage-moisturizer",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-moisturizer.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-moisturizer.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13698,7 +13830,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/verage-salubelle-hydrating-serum",
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13795,7 +13928,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/verage-toner",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-toner.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-verage-toner.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13888,7 +14022,8 @@
     },
     "references": {
       "productPage": null,
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -13990,7 +14125,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/serenity-bath-bar",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-spa-serenity-bath-bar.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-spa-serenity-bath-bar.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/hf8/h93/28499299237918.jpg"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14086,7 +14222,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/citrus-bliss-hand-lotion",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-spa-citrus-bliss-lotion.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-spa-citrus-bliss-lotion.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14187,7 +14324,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/hydrating-body-mist",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-hydrating-mist.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-hydrating-mist.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14287,7 +14425,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/refreshing-body-wash",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-body-wash.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-body-wash.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14476,7 +14615,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/supermint-toothpaste",
-      "PIP": "https://media.doterra.com/us/en/pips/supermint-toothpaste.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/supermint-toothpaste.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h4e/h80/29914299007006/SuperMint-Toothpaste-Preview%20%281%29.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14569,7 +14709,8 @@
     },
     "references": {
       "productPage": null,
-      "PIP": null
+      "PIP": null,
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14669,7 +14810,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/protecting-shampoo",
-      "PIP": "https://media.doterra.com/us/en/pips/protecting-shampoo.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/protecting-shampoo.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14769,7 +14911,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/root-to-tip-serum",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-root-to-tip-serum.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-root-to-tip-serum.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14865,7 +15008,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/face-mineral-sunscreen-daily-moisturizer",
-      "PIP": "https://media.doterra.com/us/en/pips/sun-face-mineral-sunscreen-daily-moisturizer.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/sun-face-mineral-sunscreen-daily-moisturizer.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf2/h22/29307638677534/Sun_Social.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -14961,7 +15105,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/sun-care-face-body-mineral-sunscreen-lotion",
-      "PIP": "https://media.doterra.com/us/en/pips/face-and-body-mineral-sunscreen-lotion.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/face-and-body-mineral-sunscreen-lotion.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15062,7 +15207,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/metapwr-advantage-with-collagen-nmn",
-      "PIP": "https://media.doterra.com/us/en/pips/metapwr-advantage.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/metapwr-advantage.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15164,7 +15310,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/metapwr-assist",
-      "PIP": "https://media.doterra.com/us/en/pips/metapwr-metabolic-assist.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/metapwr-metabolic-assist.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15266,7 +15413,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/metapwr-metabolic-blend-softgels",
-      "PIP": "https://media.doterra.com/us/en/pips/metapwr-metabolic-blend-softgel.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/metapwr-metabolic-blend-softgel.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15368,7 +15516,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/metapwr-mito",
-      "PIP": "https://media.doterra.com/us/en/pips/metapwr-mito2max.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/metapwr-mito2max.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15472,7 +15621,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-beadlet",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-beadlet.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-beadlet.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15576,7 +15726,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-cleaner-concentrate",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-cleaner-concentrate.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-cleaner-concentrate.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15675,7 +15826,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-foaming-hand-wash",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-foaming-hand-wash.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-onguard-foaming-hand-wash.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15774,7 +15926,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-laundry-detergent",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-laundry-detergent.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-laundry-detergent.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15873,7 +16026,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-mouthwash",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-mouthwash.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-mouthwash.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -15970,7 +16124,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-natural-whitening-toothpaste",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-toothpaste.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-toothpaste.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -16069,7 +16224,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/on-guard-sanitizing-mist",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-sanitizing-mist.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-on-guard-sanitizing-mist.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/hf7/hbd/29326999257118/New-Default-Image.png"
     },
     "lastUpdated": "2026-01-29"
   },
@@ -16170,7 +16326,8 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lavender-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-lavender-essential-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-lavender-essential-oil.pdf",
+      "promo": "https://doterra-prod-media1.s3.amazonaws.com/sys-master/root/h9a/hce/29419439063070/Preview%20Images_Lavender.png"
     },
     "lastUpdated": "2026-01-29"
   }

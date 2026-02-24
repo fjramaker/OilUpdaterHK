@@ -2,7 +2,7 @@ import json
 
 def merge_promo_and_pip(
     encyclopedia_path="encyclopedia.json",
-    pip_path="pip.json",          # your scraped file (now contains "promo")
+    pip_path="pip.json",          # your scraped file
     output_path="encyclopedia.json"
 ):
     # Load both files
@@ -12,15 +12,15 @@ def merge_promo_and_pip(
     with open(pip_path, "r", encoding="utf-8") as f:
         pip_list = json.load(f)
 
-    # Build lookup: id -> { "promo": value, "PIP": value }
-    # We map the ID to the full object so we can check for empty values later
+    # Build lookup: id -> { "promo": value, "PIP": value, "infographic": value }
     link_map = {}
     for item in pip_list:
         item_id = item.get("id")
         if item_id:
             link_map[item_id] = {
                 "promo": item.get("promo"),
-                "PIP": item.get("pip")
+                "PIP": item.get("pip"),
+                "infographic": item.get("infographic") # Added infographic
             }
 
     # Merge into encyclopedia
@@ -37,14 +37,19 @@ def merge_promo_and_pip(
             source_data = link_map[item_no]
             
             # --- PROMO LOGIC ---
-            # If promo has a value, update it. If it's empty/None, delete it.
             if source_data.get("promo"):
                 item["references"]["promo"] = source_data["promo"]
             else:
-                item["references"].pop("promo", None) # Safe delete if exists
+                item["references"].pop("promo", None)
+
+            # --- INFOGRAPHIC LOGIC ---
+            # Added infographic update/delete logic
+            if source_data.get("infographic"):
+                item["references"]["infographic"] = source_data["infographic"]
+            else:
+                item["references"].pop("infographic", None)
 
             # --- PIP LOGIC ---
-            # Standard check for PIP (backward compatibility)
             if source_data.get("PIP"):
                 item["references"]["PIP"] = source_data["PIP"]
             
@@ -57,13 +62,13 @@ def merge_promo_and_pip(
         json.dump(encyclopedia, f, indent=2, ensure_ascii=False)
 
     print("=" * 60)
-    print("PROMO + PIP MERGE SUMMARY (WITH AUTO-CLEAN)")
+    print("PROMO + PIP + INFOGRAPHIC MERGE SUMMARY")
     print("=" * 60)
     print(f"Total encyclopedia entries : {len(encyclopedia)}")
-    print(f"Links updated/cleaned     : {updated}")
+    print(f"Links updated/cleaned      : {updated}")
     print(f"Missing entries            : {missing}")
     print("=" * 60)
-    print("Done. Empty 'promo' fields have been removed from encyclopedia.json.")
+    print("Done. Encyclopedia now includes 'infographic' and clean 'promo' fields.")
 
 
 if __name__ == "__main__":

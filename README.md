@@ -18,22 +18,18 @@ The final outputs are:
 doTERRA website  
 ↓  
 1.oil_scraper.py  
-↓  
-doterra_products.json  
+∟ doterra_products.json  
 ↓  
 2.deepseek_enrich.py  
-↓  
-encyclopedia.json + PIP.json  
+∟ encyclopedia.json + PIP.json  
 ↓  
 (optional) PIP verification  
 ↓  
 5.image_scraper.py  
-↓  
-pip.json (promo images)  
+∟ pip.json (promo images)  
 ↓  
 merge_promo.py  
-↓  
-final encyclopedia.json
+∟ final encyclopedia.json
 
 ---
 ## Step-by-Step Workflow
@@ -43,25 +39,25 @@ final encyclopedia.json
 pip install -r requirements.txt
 
 ### 2) Scrape product data
-Bashpython 1.oil_scraper.py
+python 1.oil_scraper.py
 Output: doterra_products.json
 
 ### 3) Enrich product data with LLM
-Bashpython 2.deepseek_enrich.py
+python 2.deepseek_enrich.py
 Outputs:
 
 encyclopedia.json (usage, benefits, compounds, evidence)
 PIP.json (product information page links)
 
 ### 4) Scrape promotional images
-Bashpython 5.image_scraper.py
+python 5.image_scraper.py
 Output: pip.json (contains the "promo" field with direct image URLs)
 
 ### 5) (Optional) Verify PIP links
 Use an external LLM with web search to check and correct the PIP URLs in PIP.json.
 
 ### 6) Merge links into encyclopedia
-Bashpython merge_promo.py
+python merge_promo.py
 This script adds both:
 
 references.PIP (from the verified PIP.json)

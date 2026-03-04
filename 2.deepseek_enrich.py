@@ -5,30 +5,34 @@ from pathlib import Path
 from datetime import datetime
 
 # ---------------- CONFIG ----------------
-
-BATCH_SIZE = 1  # don't change!
-MODEL = "deepseek-chat" # no websearch, for that use another LLM with the PIP.json, then recombine after validating
-
+BATCH_SIZE = 1
+MODEL_DOTERRA = "deepseek-chat"
+MODEL_TCM = "deepseek-chat"          # Better for chain-of-thought on TCM
 INPUT_FILE = "doterra_products.json"
 OUTPUT_FILE = "encyclopedia.json"
 PIP_FILE = "PIP.json"
 API_KEY_FILE = "deepseek_api_key.txt"
-
+TCM_DISCLAIMER = (
+    "Traditional Chinese Medicine perspective only. "
+    "Not evaluated by doTERRA or any health authority. "
+    "For educational purposes."
+)
 # ----------------------------------------
 
 api_key = Path(API_KEY_FILE).read_text(encoding="utf-8").strip()
-
 client = openai.OpenAI(
     api_key=api_key,
     base_url="https://api.deepseek.com"
 )
 
+# ── Existing doTERRA SYSTEM + TASK PROMPT ──
+# (your original, slightly polished for clarity/consistency)
 SYSTEM_PROMPT = (
     "You are a strict JSON generator. "
     "Output ONLY valid JSON. No prose. No markdown."
 )
 
-TASK_PROMPT = """
+TASK_PROMPT = TASK_PROMPT = """
 You are an expert assistant specializing in essential oils, consumer health communication, and structured data extraction.
 
 Task:
@@ -292,8 +296,60 @@ Here is what an example looks like:
 ‘
 """
 
-# ---------- LOAD INPUT ----------
+# ── NEW: TCM-specific prompts ──
+TCM_SYSTEM_PROMPT = SYSTEM_PROMPT  # Reuse strict JSON rule
 
+TCM_TASK_PROMPT = """
+You are an expert in Traditional Chinese Medicine (TCM) and essential oil pharmacognosy.
+
+Enrich the following essential oil using ONLY these authoritative sources:
+- Peter Holmes – Aromatica Vol 1 & 2 (or The Complete Book of Essential Oils / Channeling Fragrance)
+- Evelyn Robert (with Jeffrey Yuen lineage) – Chinese Medicine Essential Oils: A Materia Medica and Practical Guide
+
+Strict constraints:
+1. NEVER invent or guess URLs — use book titles + "p. XX" or "chapter X" only.
+2. Safety: atomicUse MUST use functional descriptions only (e.g. "supports occasional restful sleep", NEVER disease names like insomnia, flu, etc.).
+3. Meridians: ONLY these codes: ["LU", "LI", "ST", "SP", "HT", "SI", "BL", "KI", "PC", "TB", "GB", "LV", "GV", "CV"]
+4. References: primary must be one of the two books above (include page/section if known); secondary can be "alchemicabotanica.com" only if relevant.
+
+First think step-by-step (Chain-of-Thought) internally:
+- Step 1: Determine nature (e.g. Warm, Cool), flavors, primary meridians from sources.
+- Step 2: Define primaryUse in 3–5 TCM-pattern words.
+- Step 3: List 3–6 atomicUse (functional symptoms only).
+- Step 4: Write concise description (1–2 sentences, TCM-focused).
+- Step 5: List any key cautions.
+
+Then output ONLY this JSON structure — nothing else:
+
+{
+  "name": "string",               // English name from input
+  "name_CN": "string",            // Chinese name + Pinyin if standard
+  "tcm": {
+    "nature": "string",
+    "flavor": ["string", ...],
+    "meridians": ["LU", ...],     // must use exact codes
+    "primaryUse": "string",
+    "atomicUse": ["string", ...],
+    "description": "string",
+    "cautions": ["string", ...]
+  },
+  "tcmReferences": {
+    "primary": {
+      "book": "string",
+      "author": "string",
+      "pageOrSection": "string | null"
+    },
+    "secondary": {
+      "site": "string | null",
+      "url": "string | null"      // only if truly known, else null
+    }
+  }
+}
+
+Input oil: { "name": "[OIL_NAME]" }
+"""
+
+# ── LOAD functions (unchanged) ──
 def load_input():
     with open(INPUT_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -305,12 +361,9 @@ def load_input():
                     return v
         raise ValueError("Could not find input array")
 
-# ---------- LOAD EXISTING OUTPUT ----------
-
 def load_existing():
     if not Path(OUTPUT_FILE).exists():
         return []
-
     with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
         try:
             data = json.load(f)
@@ -318,151 +371,145 @@ def load_existing():
                 return data
         except Exception:
             pass
-
     return []
 
-# ---------- CALL DEEPSEEK ----------
-
-def call_deepseek(item):
+# ── doTERRA call (minor polish: add print for debugging) ──
+def call_deepseek_doterra(item):
     response = client.chat.completions.create(
-        model=MODEL,
+        model=MODEL_DOTERRA,
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
-            {
-                "role": "user",
-                "content": TASK_PROMPT + "\n\nINPUT:\n" +
-                json.dumps(item, ensure_ascii=False)
-            }
+            {"role": "user", "content": TASK_PROMPT + "\n\nINPUT:\n" + json.dumps(item, ensure_ascii=False)}
         ],
-        response_format={"type": "json_object"},  # IMPORTANT
-        temperature=0,
+        response_format={"type": "json_object"},
+        temperature=0.0,
         max_tokens=2500,
         timeout=120
     )
-
-    content = response.choices[0].message.content
-
-    print("\n--- RAW DEEPSEEK OUTPUT ---")
-    print(content)
-    print("--- END OUTPUT ---\n")
-
-    if not content or not content.strip():
-        raise ValueError("DeepSeek returned empty response")
-
+    content = response.choices[0].message.content.strip()
+    if not content:
+        raise ValueError("Empty doTERRA response")
+    print(f"--- doTERRA raw for {item.get('name')}: {content[:200]}...")  # debug
     return json.loads(content)
 
-# ---------- MAIN ----------
+# ── NEW: TCM call ──
+def call_deepseek_tcm(oil_name):
+    prompt_with_name = TCM_TASK_PROMPT.replace("[OIL_NAME]", oil_name)
+    response = client.chat.completions.create(
+        model=MODEL_TCM,
+        messages=[
+            {"role": "system", "content": TCM_SYSTEM_PROMPT},
+            {"role": "user", "content": prompt_with_name}
+        ],
+        response_format={"type": "json_object"},
+        temperature=0.15,  # slight creativity for TCM nuance, but still tight
+        max_tokens=1200,
+        timeout=90
+    )
+    content = response.choices[0].message.content.strip()
+    if not content:
+        raise ValueError("Empty TCM response")
+    print(f"--- TCM raw for {oil_name}: {content[:200]}...")
+    return json.loads(content)
 
-from datetime import datetime
-import json
-import time
+# ── NEW: Merge TCM into main result ──
+def add_tcm_to_entry(entry):
+    if entry.get("category") != "Single Oil":  # adjust string if needed
+        entry["tcm"] = None
+        return entry
 
-OUTPUT_FILE = "encyclopedia.json"
-PIP_FILE = "PIP.json"
-BATCH_SIZE = 1  # assuming you defined this elsewhere
+    oil_name = entry.get("name")
+    try:
+        tcm_data = call_deepseek_tcm(oil_name)
+        # Merge cleanly
+        entry["name_CN"] = tcm_data.get("name_CN")
+        entry["tcm"] = tcm_data.get("tcm")
+        entry["tcmReferences"] = tcm_data.get("tcmReferences")
+        entry["tcmDisclaimer"] = TCM_DISCLAIMER  # per-entry disclaimer
+        print(f"✓ TCM added for {oil_name}")
+    except Exception as e:
+        print(f"⚠️ TCM failed for {oil_name}: {e}")
+        entry["tcm"] = None
+        entry["tcmDisclaimer"] = TCM_DISCLAIMER  # still add disclaimer
+    return entry
 
-
+# ── MAIN (your logic + new TCM stage) ──
 def main():
     source = load_input()
     existing = load_existing()
-
     existing_ids = {e.get("itemNo") for e in existing if isinstance(e, dict)}
-
     enriched = existing.copy()
-
     total = len(source)
     skipped_existing = 0
     processed = 0
     failed = 0
     new_entries = 0
-
-    # ---------- PIP COLLECTION ----------
     pip_entries = []
 
-    # Extract PIP from existing encyclopedia entries
+    # Extract existing PIP
     for e in existing:
         if isinstance(e, dict):
             pip_entries.append({
-                "id": e.get("id") or e.get("itemNo"),
+                "id": e.get("itemNo"),
                 "name": e.get("name"),
-                "pip": e.get("pip")
+                "pip": e.get("references", {}).get("PIP")
             })
 
-    print(f"Total source items: {total}")
-    print(f"Existing encyclopedia entries: {len(existing_ids)}")
-    print("-" * 50)
+    print(f"Total source: {total} | Existing: {len(existing_ids)}")
 
     for i in range(0, total, BATCH_SIZE):
         item = source[i]
-
         item_id = item.get("itemNo")
-
         if item_id in existing_ids:
             skipped_existing += 1
             continue
 
-        print(f"→ Processing: {item.get('name')} ({item_id})")
-
+        print(f"→ Processing new: {item.get('name')} ({item_id})")
         try:
-            result = call_deepseek(item)
-
-            if not isinstance(result, dict):
-                raise ValueError("DeepSeek did not return a JSON object")
-
-            # Add lastUpdated programmatically
+            # Step 1: doTERRA enrichment
+            result = call_deepseek_doterra(item)
             result["lastUpdated"] = datetime.utcnow().strftime("%Y-%m-%d")
+
+            # Step 2: TCM enrichment (only for new Singles)
+            result = add_tcm_to_entry(result)
 
             enriched.append(result)
             existing_ids.add(item_id)
+            processed += 1
+            new_entries += 1
 
-            # ---------- ADD TO PIP LIST ----------
+            # PIP collection
             pip_entries.append({
-                "id": result.get("id") or result.get("itemNo"),
+                "id": result.get("itemNo"),
                 "name": result.get("name"),
                 "pip": result.get("references", {}).get("PIP")
             })
 
-            processed += 1
-            new_entries += 1
-
         except Exception as e:
             failed += 1
-            print(f"⚠️ Failed: {item.get('name')} | {e}")
+            print(f"⚠️ Failed {item.get('name')}: {e}")
 
-        time.sleep(0.4)  # polite delay
+        time.sleep(0.4)
 
-    # ---------- WRITE encyclopedia.json ----------
+    # Dedupe & save PIP
+    seen = set()
+    pip_clean = [p for p in pip_entries if p.get("id") not in seen and not seen.add(p.get("id"))]
+
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(enriched, f, ensure_ascii=False, indent=2)
-
-    # ---------- WRITE PIP.json ----------
-    # Deduplicate by id (PIP.json must be clean)
-    seen = set()
-    pip_clean = []
-    for p in pip_entries:
-        pid = p.get("id")
-        if pid and pid not in seen:
-            seen.add(pid)
-            pip_clean.append(p)
 
     with open(PIP_FILE, "w", encoding="utf-8") as f:
         json.dump(pip_clean, f, ensure_ascii=False, indent=2)
 
-    # ---------- SUMMARY ----------
-
+    # Summary
     print("\n" + "=" * 60)
-    print("DEEPSEEK ENRICHMENT SUMMARY")
+    print("ENRICHMENT SUMMARY")
     print("=" * 60)
-    print(f"Total source items:       {total}")
-    print(f"Already existed (skip):   {skipped_existing}")
-    print(f"Newly enriched:          {new_entries}")
-    print(f"Failed:                  {failed}")
-    print(f"Final encyclopedia size: {len(enriched)}")
-    print(f"PIP entries exported:    {len(pip_clean)}")
-    print(f"Output files:")
-    print(f" - {OUTPUT_FILE}")
-    print(f" - {PIP_FILE}")
-    print("=" * 60)
+    print(f"Total source: {total}")
+    print(f"Skipped (existing): {skipped_existing}")
+    print(f"Newly processed: {new_entries}")
+    print(f"Failed: {failed}")
+    print(f"Final size: {len(enriched)}")
     print("Done.")
 
 if __name__ == "__main__":

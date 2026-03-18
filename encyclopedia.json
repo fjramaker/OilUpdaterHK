@@ -103,9 +103,46 @@
       "productPage": "https://www.doterra.com/US/en/p/cinnamon-bark-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-cinnamon-bark-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/cinnamon-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cinnamon-bark-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cinnamon-bark-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1587131782738-de30ea91a542?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDaW5uYW1vbiUyMEJhcmt8ZW58MHwyfHx8MTc3Mzc0MTkxOHww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "肉桂 (Ròu Guì)",
+    "tcm": {
+      "nature": "Hot",
+      "flavor": [
+        "Pungent",
+        "Sweet"
+      ],
+      "meridians": [
+        "LV",
+        "KI",
+        "SP",
+        "HT"
+      ],
+      "primaryUse": "Warms Kidney Yang, disperses cold",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes circulation of Qi and blood",
+        "eases seasonal respiratory discomfort",
+        "supports healthy menstrual flow",
+        "promotes restful sleep"
+      ],
+      "description": "Cinnamon bark essential oil strongly warms Kidney Yang and disperses internal cold, particularly benefiting the Spleen and Stomach for digestion while supporting circulation and respiratory comfort.",
+      "cautions": [
+        "Contraindicated in Yin deficiency with heat signs",
+        "Use with caution during pregnancy",
+        "Avoid in cases of excess heat or inflammatory conditions",
+        "May irritate sensitive skin; always dilute properly"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60210314",
@@ -206,9 +243,44 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/citronella-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-citronella-essential-oil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/citronella-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/citronella-15ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1710508813876-687f0da1b817?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDaXRyb25lbGxhfGVufDB8Mnx8fDE3NzM3NDE5MTl8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "香茅 (Xiāng máo)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "LV"
+      ],
+      "primaryUse": "Clears summerheat, resolves dampness, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes clear breathing",
+        "eases seasonal respiratory discomfort",
+        "supports balanced mood",
+        "helps maintain comfortable skin"
+      ],
+      "description": "Citronella essential oil primarily acts on the Lung and Spleen systems to clear summerheat and resolve dampness, while also soothing the Liver to regulate Qi flow and emotional balance.",
+      "cautions": [
+        "Use with caution in cases of Qi deficiency or cold patterns",
+        "Avoid during pregnancy",
+        "May be too cooling for those with Yang deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30420406",
@@ -310,9 +382,45 @@
       "productPage": "https://www.doterra.com/US/en/p/clary-sage-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-clary-sage-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/clary-sage-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/clary-sage-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/clary-sage-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "鼠尾草 (Shǔwěicǎo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "HT",
+        "KI"
+      ],
+      "primaryUse": "Moves Qi, calms Shen, resolves dampness",
+      "atomicUse": [
+        "supports comfortable menstrual cycles",
+        "promotes restful sleep and emotional calm",
+        "eases muscular tension and discomfort",
+        "supports healthy digestive function",
+        "helps maintain clear respiratory passages"
+      ],
+      "description": "Clary Sage essential oil enters the Liver and Spleen meridians to regulate Qi movement and resolve dampness, while its affinity for the Heart and Kidney channels helps calm the Shen and anchor floating Yang.",
+      "cautions": [
+        "Avoid during pregnancy due to potential emmenagogue effects",
+        "Use with caution in Yin deficiency with empty heat patterns",
+        "May be too warming for individuals with excess heat conditions"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30040406",
@@ -419,9 +527,44 @@
       "productPage": "https://www.doterra.com/US/en/p/clove-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-clove-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/clove-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/clove-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/clove-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1589536677029-c0aa1808fba6?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDbG92ZXxlbnwwfDJ8fHwxNzczNzQxOTIzfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "丁香 (Dīngxiāng)",
+    "tcm": {
+      "nature": "Hot",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "ST",
+        "SP",
+        "KI"
+      ],
+      "primaryUse": "Warms the middle, descends rebellious Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases occasional nausea",
+        "promotes warmth in the abdomen",
+        "supports oral comfort",
+        "eases occasional muscle tension"
+      ],
+      "description": "Clove essential oil strongly warms the Spleen and Stomach to dispel cold, descends rebellious Stomach Qi, and warms the Kidney Yang. Its pungent and hot nature makes it effective for cold patterns in the middle and lower jiao.",
+      "cautions": [
+        "Contraindicated in pregnancy",
+        "Use with caution in Yin deficiency or heat patterns",
+        "May be too heating for sensitive individuals",
+        "Avoid in cases of excess heat or fire"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60203493",
@@ -521,9 +664,45 @@
       "productPage": "https://www.doterra.com/US/en/p/copaiba-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-copaiba.pdf",
       "promo": "https://media.doterra.com/eu/images/product/copaiba-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/copaiba-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/copaiba-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "柯拜巴 (Kē bài bā)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "KI",
+        "BL"
+      ],
+      "primaryUse": "Moves Qi, resolves dampness, warms Kidneys",
+      "atomicUse": [
+        "supports comfortable respiratory function",
+        "promotes smooth flow of Qi in the chest",
+        "eases occasional joint and muscle discomfort",
+        "supports healthy urinary flow",
+        "calms occasional digestive tension"
+      ],
+      "description": "Copaiba essential oil warms and moves Qi while resolving dampness, particularly supporting Lung and Kidney systems with its dispersing and descending actions.",
+      "cautions": [
+        "Use with caution in Yin deficiency patterns",
+        "Avoid in cases of excess heat",
+        "Not recommended during pregnancy without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30780406",
@@ -624,9 +803,43 @@
       "productPage": "https://www.doterra.com/US/en/p/coriander-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-coriander-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/coriander-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/coriander-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/coriander-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1607767582993-8431e01b0952?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDb3JpYW5kZXJ8ZW58MHwyfHx8MTc3Mzc0MjI0NXww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "芫荽 (Yán Suī)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Releases exterior, promotes digestion",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes healthy appetite",
+        "eases occasional respiratory discomfort",
+        "supports healthy sweating response",
+        "harmonizes middle burner function"
+      ],
+      "description": "Coriander essential oil disperses Wind-Cold from the Lung and Wei level while warming the Spleen and Stomach to transform dampness and promote digestion. Its aromatic pungency moves Qi in the middle burner and surface.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "Avoid in early pregnancy due to emmenagogue potential",
+        "May be too warming for individuals with excess heat patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60210821",
@@ -728,9 +941,46 @@
       "productPage": "https://www.doterra.com/US/en/p/cypress-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-cypress-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/cypress-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cypress-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cypress-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1619897658297-af88a71ff7ee?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDeXByZXNzfGVufDB8Mnx8fDE3NzM3NDIyNDd8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "柏树 (Bǎi Shù)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "LV",
+        "KI"
+      ],
+      "primaryUse": "Moves Qi, resolves dampness, clears heat",
+      "atomicUse": [
+        "supports comfortable breathing during seasonal changes",
+        "promotes smooth flow of Qi in the chest and abdomen",
+        "helps maintain balanced fluid metabolism",
+        "supports calm emotional states during transitions",
+        "assists with comfortable movement in joints and muscles"
+      ],
+      "description": "Cypress essential oil enters the Lung and Spleen meridians to regulate Qi movement and transform dampness, while its bitter-cool nature helps clear heat from the Liver and Kidney systems.",
+      "cautions": [
+        "Use with caution in cases of Qi deficiency with cold patterns",
+        "Avoid during pregnancy due to potential emmenagogue effects",
+        "May be too cooling for those with Yang deficiency",
+        "Use cautiously with Yin deficiency patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60223045",
@@ -837,9 +1087,43 @@
       "productPage": "https://www.doterra.com/US/en/p/eucalyptus-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-eucalyptus-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/eucalyptus-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/eucalyptus-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/eucalyptus-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1549626328-ba583cef6438?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxFdWNhbHlwdHVzfGVufDB8Mnx8fDE3NzM3NDIyNDh8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "桉树 (Àn shù)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "BL"
+      ],
+      "primaryUse": "Releases exterior, clears heat, resolves dampness",
+      "atomicUse": [
+        "supports clear nasal and sinus passages",
+        "promotes comfortable breathing during seasonal changes",
+        "helps maintain clear skin pores",
+        "supports balanced fluid metabolism",
+        "eases occasional muscle tension"
+      ],
+      "description": "Eucalyptus essential oil enters the Lung and Bladder meridians to disperse wind-heat, open the nasal passages, and promote the downward movement of Lung Qi while clearing damp-heat from the skin and muscles.",
+      "cautions": [
+        "Avoid in cases of Yin deficiency with heat signs",
+        "Use with caution during pregnancy",
+        "May be too cooling for those with cold patterns",
+        "Dilute properly for topical use to avoid skin irritation"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 1 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "41290406",
@@ -940,9 +1224,45 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/fennel-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-fennel-essential-oil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/fennel-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/fennel-15ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1655719309339-677f66910117?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxGZW5uZWwlMjAlMjhTd2VldCUyOXxlbnwwfDJ8fHwxNzczNzQyMjUwfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "小茴香 (Xiǎo Huíxiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Sweet"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST",
+        "KI"
+      ],
+      "primaryUse": "Warms the middle, disperses cold, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion and elimination",
+        "eases occasional menstrual discomfort",
+        "promotes comfortable respiratory function",
+        "supports healthy fluid metabolism",
+        "calms occasional digestive spasms"
+      ],
+      "description": "Warms the Spleen and Stomach to dispel cold, regulates Qi to relieve stagnation, and gently tonifies the Kidney Yang. Primarily acts on the digestive and reproductive systems through its warming and moving properties.",
+      "cautions": [
+        "Contraindicated in Yin deficiency with heat signs",
+        "Use with caution during pregnancy",
+        "Avoid in cases of excess heat or fire patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "31640306",
@@ -1036,9 +1356,43 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/fractionated-coconut-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-fractionated-coconut-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-fractionated-coconut-oil.pdf",
+      "hero": "https://images.unsplash.com/photo-1554444510-592779e6e009?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxGcmFjdGlvbmF0ZWQlMjBDb2NvbnV0JTIwT2lsfGVufDB8Mnx8fDE3NzM3NDIyNTJ8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "分馏椰子油 (Fēnliú Yēzi Yóu)",
+    "tcm": {
+      "nature": "Neutral",
+      "flavor": [
+        "Sweet",
+        "Bland"
+      ],
+      "meridians": [
+        "SP",
+        "ST",
+        "LV"
+      ],
+      "primaryUse": "Nourishes Yin, moistens dryness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes skin hydration and elasticity",
+        "eases seasonal respiratory dryness",
+        "maintains healthy joint lubrication",
+        "supports balanced moisture in tissues"
+      ],
+      "description": "This carrier oil nourishes Yin fluids, moistens dryness in the lungs and intestines, and supports the Spleen's transformation and transportation functions. It acts as a harmonizing medium that carries essential oils while providing its own moistening properties.",
+      "cautions": [
+        "Use with caution in cases of severe damp accumulation or phlegm patterns",
+        "May be too moistening for those with Spleen Qi deficiency with dampness"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30070406",
@@ -1145,9 +1499,45 @@
       "productPage": "https://www.doterra.com/US/en/p/frankincense-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/frankincense-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/frankincense-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/frankincense-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1636396279298-021f7ec515e3?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxGcmFua2luY2Vuc2V8ZW58MHwyfHx8MTc3Mzc0MjI1NHww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "乳香 (Rǔ Xiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "LU",
+        "HT"
+      ],
+      "primaryUse": "Moves Qi, invigorates Blood, reduces swelling",
+      "atomicUse": [
+        "supports comfortable movement of Qi in the chest and abdomen",
+        "promotes smooth flow of Blood to support tissue comfort",
+        "helps reduce localized swelling and discomfort",
+        "supports emotional ease and mental clarity",
+        "assists in maintaining healthy respiratory function"
+      ],
+      "description": "Frankincense primarily acts on the Liver and Spleen to regulate Qi and Blood, with secondary actions to calm the Heart and support the Lungs. Its warm, pungent nature helps disperse stagnation and reduce accumulations.",
+      "cautions": [
+        "Use with caution in patterns of Yin deficiency with Heat signs",
+        "Avoid in cases of bleeding disorders without stagnation",
+        "Exercise caution during pregnancy due to its moving properties"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30090406",
@@ -1254,9 +1644,44 @@
       "productPage": "https://www.doterra.com/US/en/p/geranium-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-geranium-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/geranium-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/geranium-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/geranium-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1626112966803-873fda4b360b?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxHZXJhbml1bXxlbnwwfDJ8fHwxNzczNzQyMjU2fDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "天竺葵 (Tiānzhúkuí)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sweet",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "KI"
+      ],
+      "primaryUse": "Clears heat, cools blood, moves Liver Qi",
+      "atomicUse": [
+        "Supports comfortable menstrual cycles",
+        "Promotes emotional balance during stress",
+        "Eases occasional skin irritations",
+        "Supports healthy fluid metabolism",
+        "Promotes restful sleep patterns"
+      ],
+      "description": "Geranium essential oil primarily addresses Liver Qi stagnation with heat signs and supports Spleen function in fluid metabolism. Its cooling nature helps clear heat from the blood level while its sweet-bitter flavor combination harmonizes the middle jiao.",
+      "cautions": [
+        "Use with caution in cases of cold patterns or Yang deficiency",
+        "May be too cooling during pregnancy without proper formulation",
+        "Monitor in cases of significant Qi deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60215637",
@@ -1357,9 +1782,44 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/ginger-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-ginger-essential-oil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/ginger-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/ginger-15ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1619020986176-50be596d0c02?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxHaW5nZXJ8ZW58MHwyfHx8MTc3Mzc0MjI1N3ww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "生姜 (Shēng Jiāng)",
+    "tcm": {
+      "nature": "Hot",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Warms the middle, disperses cold",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes circulation of Qi and blood",
+        "eases seasonal respiratory discomfort",
+        "supports healthy immune response",
+        "alleviates occasional nausea"
+      ],
+      "description": "Ginger essential oil warms the Spleen and Stomach to transform dampness, releases the exterior to dispel wind-cold, and warms the Lung to transform phlegm. Its pungent-warm nature strongly moves Qi and blood circulation.",
+      "cautions": [
+        "Contraindicated in Yin deficiency with heat signs",
+        "Use with caution during pregnancy (especially first trimester)",
+        "May aggravate conditions with excess heat or fire",
+        "Avoid in cases of bleeding disorders or hemorrhagic conditions"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30100406",
@@ -1461,9 +1921,45 @@
       "productPage": "https://www.doterra.com/US/en/p/grapefruit-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-grapefruit-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/grapefruit-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/grapefruit-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/grapefruit-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1640283943282-e2e230154ade?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxHcmFwZWZydWl0fGVufDB8Mnx8fDE3NzM3NDIyNTl8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "葡萄柚 (Pútáo yòu)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Bitter",
+        "Pungent"
+      ],
+      "meridians": [
+        "LV",
+        "GB",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Qi, clears heat, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes smooth flow of Liver Qi",
+        "eases seasonal respiratory discomfort",
+        "supports healthy fluid metabolism",
+        "promotes mental clarity and focus"
+      ],
+      "description": "Grapefruit essential oil primarily acts on the Liver and Gallbladder meridians to regulate Qi flow and clear heat, while also supporting the Spleen and Stomach in transforming dampness and promoting digestion.",
+      "cautions": [
+        "Use with caution in cases of Cold deficiency patterns",
+        "May be too cooling for those with Spleen Yang deficiency",
+        "Avoid excessive use during pregnancy due to potential hormonal effects"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60209177",
@@ -1563,9 +2059,43 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/green-mandarin-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-green-mandarin-oil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/green-mandarin-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/green-mandarin-15ml.jpg",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "青橘 (Qīng Jú)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sweet",
+        "Sour"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Regulates Qi, harmonizes Middle Jiao",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases occasional tension in the digestive region",
+        "promotes a sense of emotional ease and lightness",
+        "assists with gentle cleansing of the digestive tract",
+        "helps soothe occasional irritability"
+      ],
+      "description": "Green Mandarin essential oil primarily acts on the Liver and Spleen systems to regulate Qi, particularly addressing Qi stagnation in the Middle Jiao. Its cool, sweet-sour nature helps to gently move and harmonize Qi while clearing mild heat.",
+      "cautions": [
+        "Use with caution in cases of pronounced cold or deficiency patterns in the Spleen and Stomach.",
+        "May be too cooling for individuals with significant Yang deficiency."
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30410406",
@@ -1667,9 +2197,44 @@
       "productPage": "https://www.doterra.com/US/en/p/helichrysum-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-helichrysum-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/helichrysum-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/helichrysum-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/helichrysum-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1771723664699-75291eb19d17?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxIZWxpY2hyeXN1bXxlbnwwfDJ8fHwxNzczNzQyMjYzfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "蜡菊 (Là jú)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "HT"
+      ],
+      "primaryUse": "Moves Blood, resolves stasis, calms Shen",
+      "atomicUse": [
+        "supports smooth movement of Qi and Blood",
+        "promotes comfortable circulation in tissues",
+        "eases occasional tension and discomfort",
+        "supports emotional balance during stress",
+        "assists with skin comfort and renewal"
+      ],
+      "description": "Enters Liver, Spleen, and Heart meridians to move Blood, resolve stasis, and calm the Shen. Particularly supportive for musculoskeletal comfort and emotional balance.",
+      "cautions": [
+        "Use with caution in pregnancy",
+        "May be too warming for Yin deficiency with heat signs",
+        "Monitor in cases of bleeding disorders"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "49290406",
@@ -1776,9 +2341,46 @@
       "productPage": "https://www.doterra.com/US/en/p/juniper-berry-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-juniper-berry-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/juniper-berry-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/juniper-berry-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/juniper-berry-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "杜松 (Dù Sōng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "BL",
+        "KI"
+      ],
+      "primaryUse": "Moves Qi, resolves dampness, warms Kidneys",
+      "atomicUse": [
+        "supports comfortable urination",
+        "promotes smooth movement of Qi in the lower abdomen",
+        "eases feelings of heaviness and sluggishness",
+        "supports comfortable digestion",
+        "warms and supports the lower back area"
+      ],
+      "description": "Juniper Berry essential oil primarily acts on the Lung and Spleen meridians to transform dampness and move stagnant Qi, while also warming the Kidney and Bladder to support urinary function and lower body warmth.",
+      "cautions": [
+        "Not recommended during pregnancy",
+        "Use with caution in Yin deficiency patterns",
+        "Avoid in cases of Kidney Yin deficiency with heat signs",
+        "May be too drying for individuals with Blood deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60201321",
@@ -2503,9 +3105,44 @@
       "productPage": "https://www.doterra.com/US/en/p/arborvitae-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-arborvitae-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/arborvitae-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/arborvitae-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/arborvitae-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "侧柏叶 (Cè bǎi yè)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Bitter",
+        "Astringent"
+      ],
+      "meridians": [
+        "LU",
+        "LV",
+        "KI"
+      ],
+      "primaryUse": "Clears heat, cools blood, stops bleeding",
+      "atomicUse": [
+        "supports healthy respiratory function",
+        "promotes clear skin",
+        "supports balanced emotional state",
+        "assists with seasonal respiratory comfort",
+        "helps maintain healthy hair and scalp"
+      ],
+      "description": "Arborvitae essential oil enters the Lung, Liver, and Kidney meridians to clear heat and cool blood, particularly addressing heat in the blood level with actions on the respiratory system, skin, and emotional state.",
+      "cautions": [
+        "Not recommended during pregnancy",
+        "Use with caution in cases of cold patterns or spleen deficiency",
+        "May be too cooling for those with yang deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30010406",
@@ -2606,9 +3243,44 @@
       "productPage": "https://www.doterra.com/US/en/p/basil-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-basil-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/basil-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/basil-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/basil-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1589186546395-d995e455ca8f?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxCYXNpbHxlbnwwfDJ8fHwxNzczNzQyMjY4fDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "罗勒 (Luó lè)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Sweet"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Qi, resolves dampness, warms middle",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes mental clarity and focus",
+        "supports healthy fluid metabolism",
+        "warms and comforts the middle jiao"
+      ],
+      "description": "Basil essential oil warms the middle jiao, moves stagnant Qi in the digestive system, and resolves dampness while supporting the Lung's dispersing function.",
+      "cautions": [
+        "Use with caution in Yin deficiency patterns",
+        "Avoid in cases of excess heat or inflammation",
+        "Not recommended during pregnancy without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30790406",
@@ -2710,9 +3382,44 @@
       "productPage": "https://www.doterra.com/US/en/p/bergamot-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-bergamot-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/bergamot-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/bergamot-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/bergamot-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1548504769-900b70ed122e?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxCZXJnYW1vdHxlbnwwfDJ8fHwxNzczNzQyMjcwfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "佛手柑 (Fóshǒugān)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Liver Qi, resolves damp-heat",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes emotional ease and relaxation",
+        "eases seasonal respiratory discomfort",
+        "supports healthy skin appearance",
+        "promotes restful sleep"
+      ],
+      "description": "Bergamot essential oil primarily regulates Liver Qi stagnation and clears damp-heat patterns, particularly affecting the digestive and emotional systems through its aromatic moving and cooling properties.",
+      "cautions": [
+        "Photosensitivity risk - avoid sun exposure after topical application",
+        "Use with caution in cases of Yin deficiency with empty heat",
+        "Dilute properly for topical use due to potential skin sensitivity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "41040406",
@@ -2814,9 +3521,43 @@
       "productPage": "https://www.doterra.com/US/en/p/black-pepper-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-black-pepper-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/black-pepper-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/black-pepper-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/black-pepper-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1649951806971-ad0e00408773?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxCbGFjayUyMFBlcHBlcnxlbnwwfDJ8fHwxNzczNzQyMjcxfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "胡椒 (Hújiāo)",
+    "tcm": {
+      "nature": "Hot",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "ST",
+        "SP",
+        "LV"
+      ],
+      "primaryUse": "Warms the Middle, disperses Cold",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes warmth in the abdomen",
+        "eases occasional muscular tension",
+        "supports respiratory comfort",
+        "promotes healthy circulation"
+      ],
+      "description": "Black Pepper essential oil strongly warms the Middle Jiao and Spleen-Stomach, disperses Cold accumulation, and moves Qi and Blood stagnation. Its pungent, hot nature primarily addresses Cold patterns affecting digestion and circulation.",
+      "cautions": [
+        "Contraindicated in Heat patterns, Yin deficiency with Heat signs, and inflammatory conditions.",
+        "Use with caution during pregnancy due to strong warming and moving properties.",
+        "May irritate sensitive skin; always dilute properly."
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics. Principles and Profiles by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60210042",
@@ -2918,9 +3659,44 @@
       "productPage": "https://www.doterra.com/US/en/p/black-spruce-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-black-spruce-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/black-spruce-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/black-spruce-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/black-spruce-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "黑云杉 (Hēi Yúnshān)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "KI",
+        "BL"
+      ],
+      "primaryUse": "Warms Kidney Yang, disperses Lung cold",
+      "atomicUse": [
+        "supports comfortable respiratory function during seasonal changes",
+        "promotes warmth and circulation in the lower back and limbs",
+        "encourages a grounded, resilient emotional state",
+        "supports healthy fluid metabolism and urination",
+        "eases muscular tension associated with cold patterns"
+      ],
+      "description": "Black Spruce essential oil enters the Lung and Kidney channels to warm Yang, dispel cold, and strengthen the exterior. It supports the Kidney's grasping of Qi while warming and opening the Lung's diffusing function.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with heat signs",
+        "May be too warming in excess for hot constitutions",
+        "Consider dilution and moderation during pregnancy"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60205570",
@@ -3021,9 +3797,44 @@
       "productPage": "https://www.doterra.com/US/en/p/blue-tansy-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-blue-tansy.pdf",
       "promo": "https://media.doterra.com/eu/images/product/blue-tansy-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/blue-tansy-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/blue-tansy-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "蓝艾菊 (Lán Ài Jú)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Bitter",
+        "Pungent"
+      ],
+      "meridians": [
+        "LV",
+        "LU",
+        "SP"
+      ],
+      "primaryUse": "Clears heat, resolves toxicity, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes restful sleep",
+        "eases seasonal respiratory discomfort",
+        "supports emotional balance",
+        "soothes occasional skin irritation"
+      ],
+      "description": "Blue Tansy essential oil primarily enters the Liver and Lung meridians to clear heat and resolve toxicity, while also supporting Spleen function to regulate Qi movement and address damp-heat patterns.",
+      "cautions": [
+        "Avoid in pregnancy due to emmenagogue properties",
+        "Use with caution in Yin deficiency patterns",
+        "May be too cooling for cold or deficient conditions"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "49300306",
@@ -3125,9 +3936,45 @@
       "productPage": "https://www.doterra.com/US/en/p/cedarwood-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-cedarwood-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/cedarwood-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cedarwood-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cedarwood-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1636396279546-2294149dc46e?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDZWRhcndvb2R8ZW58MHwyfHx8MTc3Mzc0MjI3N3ww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "雪松 (Xuě sōng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "KI",
+        "BL"
+      ],
+      "primaryUse": "Warms Kidney Yang, resolves dampness",
+      "atomicUse": [
+        "supports comfortable respiratory function",
+        "promotes restful sleep and calm mood",
+        "eases occasional muscle and joint discomfort",
+        "supports healthy fluid metabolism",
+        "maintains comfortable skin"
+      ],
+      "description": "Cedarwood essential oil warms and strengthens Kidney Yang while resolving dampness through its pungent and bitter properties. It supports the Lung and Spleen systems in fluid metabolism and provides grounding stability.",
+      "cautions": [
+        "Use with caution in Yin deficiency patterns",
+        "Avoid in cases of excess heat or inflammation",
+        "Not recommended during pregnancy without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "41850406",
@@ -3229,9 +4076,42 @@
       "productPage": "https://www.doterra.com/US/en/p/cilantro-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-cilantro-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/cilantro-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cilantro-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/cilantro-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1613591629944-a4aacd312cff?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxDaWxhbnRyb3xlbnwwfDJ8fHwxNzczNzQyMjc4fDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "芫荽 (Yán Suī)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "SP"
+      ],
+      "primaryUse": "Releases exterior, promotes digestion",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes healthy sweating",
+        "supports appetite regulation",
+        "assists with occasional nausea"
+      ],
+      "description": "Cilantro essential oil primarily affects the Lung and Spleen systems, working to release exterior pathogens through mild diaphoresis while regulating digestive Qi movement and resolving dampness.",
+      "cautions": [
+        "Use with caution in Yin deficiency patterns",
+        "Avoid in cases of excessive heat or fever",
+        "Not recommended during pregnancy due to emmenagogue potential"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30120406",
@@ -3333,9 +4213,44 @@
       "productPage": "https://www.doterra.com/US/en/p/lemon-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/lemon-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lemon-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lemon-infographic.pdf",
+      "hero": "https://images.unsplash.com/flagged/photo-1587302164675-820fe61bbd55?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxMZW1vbnxlbnwwfDJ8fHwxNzczNzQyMjgwfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "柠檬 (Níngméng)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sour",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "ST",
+        "SP"
+      ],
+      "primaryUse": "Clears heat, regulates Qi, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes smooth flow of Liver Qi",
+        "eases seasonal respiratory discomfort",
+        "supports clear thinking and mental focus",
+        "promotes healthy skin appearance"
+      ],
+      "description": "Lemon essential oil primarily enters the Liver, Stomach, and Spleen meridians. Its cool nature and sour-bitter flavor help clear heat, regulate Qi stagnation, and transform dampness, particularly supporting digestive comfort and emotional balance.",
+      "cautions": [
+        "Use with caution in cases of Cold deficiency patterns or Spleen Yang deficiency",
+        "May be too cooling for those with pronounced Cold patterns",
+        "Dilute properly for topical use due to potential phototoxicity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30130406",
@@ -3441,9 +4356,45 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lemongrass-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-lemongrass.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/lemongrass-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/lemongrass-15ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1636396279211-25e3a26b2621?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxMZW1vbmdyYXNzfGVufDB8Mnx8fDE3NzM3NDIyODJ8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "香茅 (Xiāng máo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Releases exterior, resolves dampness, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes circulation of Qi",
+        "helps maintain clear breathing passages",
+        "supports healthy perspiration"
+      ],
+      "description": "Lemongrass essential oil primarily acts on the Lung and Spleen systems to release exterior pathogens, resolve dampness, and promote the smooth flow of Qi, particularly addressing patterns of external wind-cold with internal dampness.",
+      "cautions": [
+        "Not recommended during pregnancy",
+        "Use with caution in Yin deficiency patterns",
+        "May be too drying for individuals with Blood deficiency",
+        "Avoid in cases of excess heat or fever without exterior signs"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60210673",
@@ -3543,9 +4494,44 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/lemon-eucalyptus-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-lemon-eucalyptus-essential-oil-blend.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/lemon-eucalyptus-15ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/lemon-eucalyptus-15ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1747373015643-9072d87256a3?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxMZW1vbiUyMEV1Y2FseXB0dXN8ZW58MHwyfHx8MTc3Mzc0MjI4NHww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "柠檬桉 (Níngméng ān)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "LV",
+        "SP"
+      ],
+      "primaryUse": "Clears wind-heat, resolves dampness",
+      "atomicUse": [
+        "supports clear respiratory passages",
+        "eases seasonal respiratory discomfort",
+        "promotes comfortable movement of Qi",
+        "supports healthy fluid metabolism",
+        "helps maintain clear skin"
+      ],
+      "description": "This essential oil primarily enters the Lung and Liver meridians to clear wind-heat patterns and resolve dampness, with secondary action on the Spleen to support fluid transformation.",
+      "cautions": [
+        "Not recommended during pregnancy",
+        "Use with caution in cases of Yin deficiency with heat signs",
+        "May be too cooling for those with cold patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30870406",
@@ -3647,9 +4633,44 @@
       "productPage": "https://www.doterra.com/US/en/p/lime-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-lime-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/lime-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lime-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lime-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1623445399252-7ab5243a6fd6?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxMaW1lfGVufDB8Mnx8fDE3NzM3NDIyODV8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "青柠 (Qīngníng)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sour",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "GB",
+        "ST"
+      ],
+      "primaryUse": "Clears heat, regulates Qi, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes smooth flow of liver Qi",
+        "eases feelings of tension and frustration",
+        "helps clear damp-heat patterns",
+        "supports respiratory comfort with heat signs"
+      ],
+      "description": "Lime essential oil primarily acts on the Liver and Gallbladder meridians to regulate Qi stagnation and clear heat, while also addressing Stomach damp-heat to support digestive comfort.",
+      "cautions": [
+        "Use with caution in cases of cold deficiency patterns",
+        "May be too cooling for those with spleen Qi deficiency",
+        "Dilute properly for topical use due to potential phototoxicity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60201177",
@@ -3749,9 +4770,43 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/litsea-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/doterra-litsea-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/doterra-litsea-oil.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "山鸡椒 (Shān Jī Jiāo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "SP",
+        "ST",
+        "LV"
+      ],
+      "primaryUse": "Warms middle, moves Qi, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases occasional abdominal discomfort",
+        "promotes smooth flow of Qi",
+        "helps resolve damp accumulation",
+        "supports respiratory comfort"
+      ],
+      "description": "Warms the Spleen and Stomach to transform dampness and move stagnant Qi, while also supporting the Lung's dispersing function for respiratory comfort.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "May be too warming in excess for hot constitutions",
+        "Exercise caution during pregnancy without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30140406",
@@ -3858,9 +4913,45 @@
       "productPage": "https://www.doterra.com/US/en/p/marjoram-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-marjoram-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/marjoram-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/marjoram-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/marjoram-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "马郁兰 (Mǎ yù lán)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "HT",
+        "LV"
+      ],
+      "primaryUse": "Moves Qi, calms Shen, warms channels",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes restful sleep",
+        "eases seasonal respiratory discomfort",
+        "soothes occasional muscle tension",
+        "supports emotional balance"
+      ],
+      "description": "Marjoram essential oil warms and moves Qi, particularly in the Lung and Spleen systems, while calming the Heart Shen. Its pungent-bitter nature helps resolve stagnation and mild dampness while providing grounding warmth.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "Avoid in early pregnancy due to emmenagogue potential",
+        "May be too warming for excess heat patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30850406",
@@ -3962,9 +5053,44 @@
       "productPage": "https://www.doterra.com/US/en/p/melissa-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-melissa-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/melissa-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/melissa-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/melissa-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "香蜂草 (Xiang Feng Cao)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sweet",
+        "Bitter"
+      ],
+      "meridians": [
+        "HT",
+        "LV",
+        "SP"
+      ],
+      "primaryUse": "Clears heat, calms Shen, harmonizes Liver Qi",
+      "atomicUse": [
+        "supports emotional balance during stress",
+        "promotes comfortable digestion after meals",
+        "eases occasional tension in head and neck",
+        "supports restful sleep patterns",
+        "soothes occasional skin irritations"
+      ],
+      "description": "Melissa essential oil enters the Heart, Liver, and Spleen meridians to clear heat and calm the Shen while harmonizing Liver Qi to address emotional and digestive disharmonies.",
+      "cautions": [
+        "Use with caution in cases of cold deficiency patterns",
+        "Avoid during pregnancy without professional guidance",
+        "May be too cooling for those with Spleen Yang deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30160406",
@@ -4071,9 +5197,44 @@
       "productPage": "https://www.doterra.com/US/en/p/myrrh-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-myrrh-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/myrrh-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/myrrh-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/myrrh-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "没药 (Mò yào)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "HT"
+      ],
+      "primaryUse": "Invigorates blood, disperses stagnation",
+      "atomicUse": [
+        "supports healthy blood circulation",
+        "promotes comfortable movement in joints and tissues",
+        "eases menstrual discomfort associated with stagnation",
+        "supports tissue repair and wound healing",
+        "helps maintain clear respiratory passages"
+      ],
+      "description": "Myrrh strongly invigorates blood circulation and disperses stagnation, particularly benefiting the Liver and Heart systems. It moves Qi and blood while supporting tissue regeneration and clearing obstructions.",
+      "cautions": [
+        "Avoid during pregnancy due to strong moving properties",
+        "Use cautiously with Yin deficiency or heat patterns",
+        "May be too drying for those with blood deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30180406",
@@ -4179,9 +5340,45 @@
       "productPage": "https://www.doterra.com/US/en/p/oregano-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-oregano-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/oregano-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/oregano-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/oregano-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1570647556977-b77ee6f3fac2?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxPcmVnYW5vfGVufDB8Mnx8fDE3NzM3NDIyOTR8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "牛至 (Niú zhì)",
+    "tcm": {
+      "nature": "Hot",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Warms Lung, resolves dampness, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes clear breathing passages",
+        "supports healthy immune response",
+        "maintains comfortable joint movement"
+      ],
+      "description": "Oregano essential oil strongly warms the Lung and Spleen systems, disperses cold, resolves dampness, and moves stagnant Qi. Its pungent and bitter properties help expel pathogens and support digestive and respiratory functions.",
+      "cautions": [
+        "Contraindicated in pregnancy",
+        "Avoid in Yin deficiency with heat signs",
+        "Use with caution in hot patterns or febrile conditions",
+        "May irritate sensitive skin - always dilute properly"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30890406",
@@ -4283,9 +5480,43 @@
       "productPage": "https://www.doterra.com/US/en/p/patchouli-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-patchouli-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/patchouli-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/patchouli-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/patchouli-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "广藿香 (Guǎng Huò Xiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "SP",
+        "ST",
+        "LV"
+      ],
+      "primaryUse": "Resolves dampness, harmonizes middle jiao",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes balanced fluid metabolism",
+        "supports healthy appetite",
+        "assists with comfortable elimination"
+      ],
+      "description": "Patchouli essential oil warms and transforms dampness in the spleen and stomach, harmonizes the middle jiao to support digestion, and gently moves qi to relieve stagnation while having a mild aromatic quality that can support respiratory comfort.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "May be too drying in conditions of fluid deficiency",
+        "Consider reduced dosage during pregnancy"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30190406",
@@ -4391,9 +5622,43 @@
       "productPage": "https://www.doterra.com/US/en/p/peppermint-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-peppermint-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/peppermnt-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/peppermint-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/peppermint-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1574209908880-a2d3caa70f84?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxQZXBwZXJtaW50fGVufDB8Mnx8fDE3NzM3NDIyOTd8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "薄荷 (Bòhe)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "LV"
+      ],
+      "primaryUse": "Releases exterior, clears heat, moves Liver Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes clear-headedness and mental focus",
+        "soothes occasional muscle tension",
+        "supports comfortable breathing"
+      ],
+      "description": "Peppermint essential oil disperses Wind-Heat from the Lung and Liver meridians, clears heat and toxins, and moves stagnant Qi to support digestive comfort and respiratory ease.",
+      "cautions": [
+        "Avoid in Yin deficiency with heat signs",
+        "Use cautiously during pregnancy",
+        "May be too cooling for those with Cold patterns",
+        "Dilute properly for sensitive skin"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 1 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60201695",
@@ -4495,9 +5760,44 @@
       "productPage": "https://www.doterra.com/US/en/p/petitgrain-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-petitgrain-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/petitgrain-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/petitgrain-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/petitgrain-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "苦橙叶 (Kǔ chéng yè)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Bitter",
+        "Pungent"
+      ],
+      "meridians": [
+        "LV",
+        "HT",
+        "SP"
+      ],
+      "primaryUse": "Clears heat, soothes Liver, calms Shen",
+      "atomicUse": [
+        "supports emotional balance during stress",
+        "promotes restful sleep patterns",
+        "eases muscular tension from emotional strain",
+        "supports comfortable digestion during emotional upset",
+        "helps maintain clear thinking during emotional challenges"
+      ],
+      "description": "Petitgrain essential oil primarily enters the Liver, Heart, and Spleen meridians to clear heat, soothe constrained Liver Qi, and calm the Shen. Its cooling bitter-pungent nature helps resolve emotional stagnation while supporting digestive and nervous system harmony.",
+      "cautions": [
+        "Use with caution in cases of Cold deficiency patterns",
+        "May be too cooling for those with Spleen Yang deficiency",
+        "Consider dilution for sensitive skin"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60209176",
@@ -4598,9 +5898,43 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/pink-pepper-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-pink-pepper.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/pink-pepper-5ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/pink-pepper-5ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1527325678964-54921661f888?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxQaW5rJTIwUGVwcGVyfGVufDB8Mnx8fDE3NzM3NDIzMDF8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "粉红胡椒 (Fěnhóng Hújiāo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Warms middle, disperses cold, moves Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases occasional respiratory tightness",
+        "promotes smooth Qi movement",
+        "helps maintain comfortable joint mobility",
+        "supports balanced emotional responses"
+      ],
+      "description": "Pink Pepper essential oil warms the middle Jiao and Lung, disperses cold accumulation, and moves stagnant Qi while supporting the Spleen's transformative functions.",
+      "cautions": [
+        "Use with caution in heat patterns",
+        "Avoid in Yin deficiency with heat signs",
+        "Dilute properly for topical use"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30800406",
@@ -4702,9 +6036,43 @@
       "productPage": "https://www.doterra.com/US/en/p/roman-chamomile-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-roman-chamomile-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/roman-chamomile-5ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/roman-chamomile-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/roman-chamomile-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "罗马洋甘菊 (Luómǎ Yánggānjú)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Bitter",
+        "Sweet"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "HT"
+      ],
+      "primaryUse": "Clears heat, soothes Liver, calms Shen",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes restful sleep",
+        "eases occasional tension and discomfort",
+        "supports emotional balance during transitions",
+        "soothes occasional skin irritations"
+      ],
+      "description": "This essential oil enters the Liver, Spleen, and Heart meridians to clear heat and soothe constrained Liver Qi, while calming the Shen and supporting digestive comfort through its bitter and sweet properties.",
+      "cautions": [
+        "Use with caution in cases of pronounced cold patterns or Yang deficiency",
+        "Generally considered safe in pregnancy when properly diluted, but consult a practitioner"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "Chinese Medicine Essential Oils by Evelyn Robert (Jeffrey Yuen lineage)",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60211362",
@@ -4805,9 +6173,43 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/rose-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-rose-essential-oil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/rose-10ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/rose-10ml.jpg",
+      "hero": "https://images.unsplash.com/photo-1548460464-2a68877c7a5f?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxSb3NlfGVufDB8Mnx8fDE3NzM3NDIzMDR8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "玫瑰 (Méiguī)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Sweet",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "HT",
+        "SP"
+      ],
+      "primaryUse": "Moves Liver Qi, nourishes Heart Blood",
+      "atomicUse": [
+        "supports emotional balance during stress",
+        "promotes comfortable menstrual cycles",
+        "eases occasional tension in the chest",
+        "supports healthy skin appearance",
+        "promotes a sense of calm and well-being"
+      ],
+      "description": "Rose essential oil primarily acts on the Liver and Heart systems. It moves stagnant Liver Qi to relieve constraint, while also nourishing Heart Blood to calm the spirit (Shen).",
+      "cautions": [
+        "Use with caution in cases of pronounced Cold or Deficiency patterns",
+        "May be too cooling for those with Spleen Yang deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics. Applications and Profiles by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30200406",
@@ -4909,9 +6311,45 @@
       "productPage": "https://www.doterra.com/US/en/p/rosemary-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-rosemary-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/rosemary-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/rosemary-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/rosemary-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1650964336695-448cc983e700?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxSb3NlbWFyeXxlbnwwfDJ8fHwxNzczNzk3ODQwfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "迷迭香 (Mídiéxiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "HT",
+        "GB"
+      ],
+      "primaryUse": "Opens the orifices, moves Qi, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes clear thinking and mental focus",
+        "eases seasonal respiratory discomfort",
+        "supports healthy circulation",
+        "helps maintain comfortable muscle and joint movement"
+      ],
+      "description": "Rosemary essential oil warms and moves Qi, particularly in the Spleen and Lungs, while resolving dampness and opening the sensory orifices to support mental clarity and respiratory comfort.",
+      "cautions": [
+        "Avoid in pregnancy, especially first trimester",
+        "Use with caution in Yin deficiency or heat patterns",
+        "May be too stimulating for those with excess heat or hyperactivity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "41860406",
@@ -5012,9 +6450,46 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/sandalwood-hawaiian-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-sandalwood-hawaiian-essential-oil.pdf",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/hawaiian-sandalwood-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/hawaiian-sandalwood-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1621815042878-5c1c3cdd1de0?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxTYW5kYWx3b29kJTIwJTI4SGF3YWlpYW4lMjl8ZW58MHwyfHx8MTc3Mzc5Nzg0MXww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "檀香 (Tánxiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Sweet"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST",
+        "KI"
+      ],
+      "primaryUse": "Moves Qi, harmonizes Middle Jiao",
+      "atomicUse": [
+        "supports comfortable breathing",
+        "promotes restful sleep",
+        "eases occasional digestive discomfort",
+        "supports emotional balance during stress",
+        "maintains healthy urinary flow"
+      ],
+      "description": "Warms and moves Qi in the chest and abdomen, harmonizes the Stomach and Spleen, anchors the Shen to calm the spirit, and gently tonifies Kidney Qi.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "Avoid in acute febrile conditions",
+        "Exercise caution during pregnancy",
+        "May be too warming for excess heat patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60203558",
@@ -5116,9 +6591,43 @@
       "productPage": "https://www.doterra.com/US/en/p/siberian-fir-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-siberian-fir.pdf",
       "promo": "https://media.doterra.com/eu/images/product/siberian-fir-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/siberian-fir-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/siberian-fir-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "西伯利亚冷杉 (Xībólìyà Lěngshān)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "KI",
+        "BL"
+      ],
+      "primaryUse": "Warms Kidney Yang, disperses cold-damp",
+      "atomicUse": [
+        "supports comfortable respiration",
+        "promotes warmth and circulation in the lower back and knees",
+        "eases feelings of stiffness and discomfort in muscles and joints",
+        "supports a grounded and resilient emotional state",
+        "helps maintain clear respiratory passages"
+      ],
+      "description": "This oil warms the Kidney Yang to strengthen the lower back and dispel cold-damp obstruction from the channels, particularly affecting the Lung, Kidney, and Bladder systems. Its pungent and bitter properties promote circulation and resolve stagnation.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with heat signs or empty heat patterns.",
+        "May be too warming during pregnancy; consult a practitioner."
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics. Applications and Profiles by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60223674",
@@ -5218,9 +6727,45 @@
     },
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/spanish-sage-oil",
-      "PIP": "https://media.doterra.com/us/en/pips/spanish-sage-oil.pdf"
+      "PIP": "https://media.doterra.com/us/en/pips/spanish-sage-oil.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "西班牙鼠尾草 (Xībānyá Shǔwěicǎo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "HT",
+        "LV"
+      ],
+      "primaryUse": "Moves Qi, clears heat, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes restful sleep",
+        "eases seasonal respiratory discomfort",
+        "supports emotional balance during stress",
+        "promotes comfortable menstrual cycles"
+      ],
+      "description": "Spanish Sage essential oil primarily acts on the Lung and Spleen systems to move Qi and resolve dampness, while also clearing heat from the Heart and Liver to support emotional balance.",
+      "cautions": [
+        "Avoid during pregnancy due to potential emmenagogue effects",
+        "Use with caution in Yin deficiency patterns",
+        "May be too warming for excess heat conditions"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "31610406",
@@ -5321,9 +6866,43 @@
       "productPage": "https://www.doterra.com/US/en/p/spearmint-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-spearmint-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/spearmint-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/spearmint-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/spearmint-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "留兰香 (Liú Lán Xiāng)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent"
+      ],
+      "meridians": [
+        "LU",
+        "LV",
+        "ST"
+      ],
+      "primaryUse": "Clears heat, disperses wind-heat",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases seasonal respiratory discomfort",
+        "promotes clear breathing",
+        "supports emotional balance during stress",
+        "soothes occasional muscle tension"
+      ],
+      "description": "Spearmint essential oil primarily enters the Lung and Liver meridians to clear wind-heat patterns and soothe constrained Liver Qi, while also supporting Stomach function to regulate digestion.",
+      "cautions": [
+        "Use with caution in cases of cold deficiency patterns",
+        "May be too cooling for those with Spleen Yang deficiency",
+        "Generally considered safe in pregnancy at low dilution but consult practitioner"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60202835",
@@ -5425,9 +7004,44 @@
       "productPage": "https://www.doterra.com/US/en/p/tangerine-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-tangerine-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/tangerine-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/tangerine-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/tangerine-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxUYW5nZXJpbmV8ZW58MHwyfHx8MTc3Mzc5Nzg0OHww&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "陈皮 (Chén Pí)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "SP",
+        "LV",
+        "LU"
+      ],
+      "primaryUse": "Regulates Qi, resolves dampness",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "eases feelings of fullness and bloating",
+        "promotes smooth flow of Qi in the chest and abdomen",
+        "helps clear phlegm-damp accumulation",
+        "supports healthy appetite"
+      ],
+      "description": "Tangerine essential oil primarily regulates Qi, especially of the Spleen and Stomach, to resolve dampness and phlegm. It moves stagnant Qi in the middle burner to support digestive comfort and can address phlegm-damp patterns affecting the respiratory system.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with heat signs",
+        "May be too drying in patterns of dryness",
+        "Exercise caution during pregnancy, especially in first trimester"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30150406",
@@ -5529,9 +7143,45 @@
       "productPage": "https://www.doterra.com/US/en/p/tea-tree-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-tea-tree-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/melaleuca-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/melaleuca-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/melaleuca-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "茶树油 (Chá Shù Yóu)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "LV"
+      ],
+      "primaryUse": "Clears heat, resolves dampness, expels wind",
+      "atomicUse": [
+        "supports clear respiratory passages",
+        "promotes comfortable skin appearance",
+        "assists in maintaining balanced moisture levels",
+        "supports the body's natural cleansing processes",
+        "helps maintain a comfortable environment for minor skin concerns"
+      ],
+      "description": "Tea Tree essential oil enters the Lung, Spleen, and Liver meridians to clear heat and resolve dampness, particularly addressing damp-heat patterns affecting the skin and respiratory system while supporting the body's defensive Qi.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with empty heat",
+        "May be too drying for individuals with dry constitutions",
+        "Avoid during pregnancy without professional guidance",
+        "Potential skin sensitivity in some individuals"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60223193",
@@ -5637,9 +7287,45 @@
       "productPage": "https://www.doterra.com/US/en/p/thyme-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-thyme-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/thyme-15ml.jpg",
-      "infographic": "http://media.doterra.com/hk-otg/en/flyers/thyme-infographic.pdf"
+      "infographic": "http://media.doterra.com/hk-otg/en/flyers/thyme-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1681330266932-391fd00f805f?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxUaHltZXxlbnwwfDJ8fHwxNzczNzk3ODUyfDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "百里香 (Bǎilǐxiāng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Warms Lung, resolves phlegm, moves Qi",
+      "atomicUse": [
+        "supports comfortable respiration",
+        "promotes clear breathing passages",
+        "eases seasonal respiratory discomfort",
+        "supports comfortable digestion",
+        "maintains healthy immune response"
+      ],
+      "description": "Thyme essential oil warms the Lung and Spleen, disperses cold, resolves phlegm-damp, and moves Qi to support respiratory and digestive functions while strengthening defensive Qi.",
+      "cautions": [
+        "Avoid in Yin deficiency with heat signs",
+        "Use with caution during pregnancy",
+        "May be too warming for hot constitutions",
+        "Dilute properly for topical use"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60216413",
@@ -5745,9 +7431,45 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/tulsi-holy-basil-oil",
       "PIP": "https://media.doterra.com/us/en/pips/tulsi-holy-basil.pdf",
-      "promo": "https://media.doterra.com/eu/images/product/tulsi-5ml.jpg"
+      "promo": "https://media.doterra.com/eu/images/product/tulsi-5ml.jpg",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "圣罗勒 (Shèng Luólè)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "SP",
+        "ST",
+        "HT"
+      ],
+      "primaryUse": "Releases exterior, resolves dampness, regulates Qi",
+      "atomicUse": [
+        "supports comfortable respiration",
+        "promotes balanced digestion",
+        "eases seasonal respiratory discomfort",
+        "supports emotional equilibrium during stress",
+        "maintains healthy fluid metabolism"
+      ],
+      "description": "Warms and releases the exterior through the Lung, resolves dampness and regulates Qi in the Spleen and Stomach, and calms the Shen through the Heart.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "May be too warming in excess for hot constitutions",
+        "Exercise caution during pregnancy without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60209175",
@@ -5852,9 +7574,44 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/turmeric-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-turmeric-essential-oil.pdf",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/turmeric-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/turmeric-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1615485500834-bc10199bc727?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxUdXJtZXJpY3xlbnwwfDJ8fHwxNzczNzk3ODU1fDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "姜黄 (Jiāng Huáng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Qi, invigorates blood, resolves dampness",
+      "atomicUse": [
+        "supports comfortable movement of Qi in the chest and abdomen",
+        "promotes healthy circulation and comfortable movement",
+        "supports comfortable digestion and healthy appetite",
+        "eases occasional menstrual discomfort",
+        "supports joint comfort and flexibility"
+      ],
+      "description": "Turmeric essential oil primarily enters the Liver, Spleen, and Stomach meridians. Its warm, pungent, and bitter nature helps to move Qi and blood, break up stagnation, and resolve dampness, particularly in the middle jiao.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with heat signs",
+        "Use with caution during pregnancy, especially in the first trimester",
+        "May be too warming for individuals with excess heat patterns"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30430406",
@@ -5956,9 +7713,43 @@
       "productPage": "https://www.doterra.com/US/en/p/vetiver-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-vetiver-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/vetiver-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/vetiver-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/vetiver-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "岩兰草 (Yán lán cǎo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Sweet",
+        "Bitter"
+      ],
+      "meridians": [
+        "SP",
+        "HT",
+        "KI"
+      ],
+      "primaryUse": "Strengthens Spleen, anchors Heart Qi",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes restful sleep",
+        "eases occasional anxious feelings",
+        "supports healthy fluid metabolism",
+        "maintains grounded energy"
+      ],
+      "description": "Vetiver strengthens the Spleen to resolve dampness and transform fluids while anchoring Heart Qi to calm the spirit and stabilize emotions through its grounding, earthy nature.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "May be too warming in excess for hot constitutions"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30170406",
@@ -6065,9 +7856,44 @@
       "productPage": "https://www.doterra.com/US/en/p/wild-orange-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-wild-orange-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/wild-orange-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/wild-orange-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/wild-orange-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1586618749351-8b86b75c5320?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxXaWxkJTIwT3JhbmdlfGVufDB8Mnx8fDE3NzM3OTc4NTh8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "野橙 (Yě Chéng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Sweet"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Qi, harmonizes Middle Jiao",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes smooth flow of Liver Qi",
+        "eases occasional tension in the chest and abdomen",
+        "supports healthy appetite",
+        "creates an uplifting aromatic environment"
+      ],
+      "description": "Wild Orange essential oil primarily acts on the Liver and Spleen/Stomach systems to regulate Qi movement, particularly addressing stagnation in the Middle Jiao while having an uplifting aromatic effect.",
+      "cautions": [
+        "Use with caution in cases of Yin deficiency with heat signs",
+        "May be too warming for individuals with excess heat patterns",
+        "Consider dilution for sensitive skin"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "31620306",
@@ -6167,9 +7993,47 @@
       "productPage": "https://www.doterra.com/US/en/p/wintergreen-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-wintergreen-nepalese-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/wintergreen-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/wintergreen-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/wintergreen-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "冬青 (Dōng Qīng)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LU",
+        "LV",
+        "BL",
+        "GB"
+      ],
+      "primaryUse": "Disperses Wind-Cold, unblocks channels",
+      "atomicUse": [
+        "supports comfortable movement of joints and muscles",
+        "eases seasonal respiratory discomfort",
+        "promotes clear nasal passages",
+        "supports comfortable digestion",
+        "promotes a sense of calm and focus"
+      ],
+      "description": "Wintergreen essential oil primarily enters the Lung and Liver channels to disperse Wind-Cold pathogens and unblock the channels, while also supporting the Gallbladder's decision-making function. Its warming and pungent nature helps move Qi and Blood stagnation in the musculoskeletal system.",
+      "cautions": [
+        "Contraindicated in pregnancy and lactation",
+        "Use with caution in Yin deficiency with Heat signs",
+        "Avoid in cases of internal Heat or inflammation",
+        "May cause skin irritation - always dilute properly",
+        "Not for internal use without professional guidance"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60207959",
@@ -6270,9 +8134,44 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/yarrow-pom-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-yarrow-pom.pdf",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/yarrow-pom-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/yarrow-pom-infographic.pdf",
+      "hero": null
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "蓍草 (Shī Cǎo)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "LV",
+        "SP",
+        "ST"
+      ],
+      "primaryUse": "Moves Qi, resolves dampness, stops bleeding",
+      "atomicUse": [
+        "supports comfortable digestion",
+        "promotes smooth menstrual flow",
+        "eases seasonal respiratory discomfort",
+        "supports healthy circulation",
+        "calms nervous tension"
+      ],
+      "description": "Yarrow essential oil enters the Liver, Spleen, and Stomach meridians to regulate Qi movement, resolve damp accumulation, and address bleeding patterns through its astringent and moving properties.",
+      "cautions": [
+        "Avoid during pregnancy due to emmenagogue effects",
+        "Use with caution in Yin deficiency with heat signs",
+        "May be too drying for those with Blood deficiency"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2 by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "30240406",
@@ -6374,9 +8273,46 @@
       "productPage": "https://www.doterra.com/US/en/p/ylang-ylang-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-ylang-ylang-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/ylang-ylang-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/ylang-ylang-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/ylang-ylang-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1636403164151-9f564e4aec0b?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxZbGFuZyUyMFlsYW5nfGVufDB8Mnx8fDE3NzM3OTc4NjR8MA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "依兰依兰 (Yīlán Yīlán)",
+    "tcm": {
+      "nature": "Warm",
+      "flavor": [
+        "Sweet",
+        "Pungent"
+      ],
+      "meridians": [
+        "HT",
+        "LV",
+        "KI",
+        "SP"
+      ],
+      "primaryUse": "Calms Shen, regulates Qi, warms Kidney Yang",
+      "atomicUse": [
+        "promotes restful sleep and emotional calm",
+        "supports comfortable breathing patterns",
+        "eases muscular tension and discomfort",
+        "supports healthy reproductive system function",
+        "maintains balanced skin moisture"
+      ],
+      "description": "Ylang Ylang essential oil calms the Heart Shen to settle emotions, warms and moves Qi to relieve constraint, and gently warms Kidney Yang to support vitality while regulating the Liver to smooth Qi flow.",
+      "cautions": [
+        "Use with caution in Yin deficiency with heat signs",
+        "Avoid in early pregnancy due to potential uterine stimulation",
+        "May be too warming for individuals with excess heat patterns",
+        "Dilute properly for topical use to avoid skin sensitivity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   },
   {
     "itemNo": "60210316",
@@ -9109,7 +11045,7 @@
     "references": {
       "productPage": "https://www.doterra.com/US/en/p/frankincense-touch-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-frankincense-touch-essential-oil-blend.pdf",
-      "promo":"https://media.doterra.com/eu/images/product/frankincense-10ml.jpg",
+      "promo": "https://media.doterra.com/eu/images/product/frankincense-10ml.jpg",
       "infographic": "https://media.doterra.com/hk-otg/en/flyers/frankincense-infographic.pdf"
     },
     "lastUpdated": "2026-01-29"
@@ -16280,8 +18216,43 @@
       "productPage": "https://www.doterra.com/US/en/p/lavender-oil",
       "PIP": "https://media.doterra.com/us/en/pips/doterra-lavender-essential-oil.pdf",
       "promo": "https://media.doterra.com/eu/images/product/lavender-15ml.jpg",
-      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lavender-infographic.pdf"
+      "infographic": "https://media.doterra.com/hk-otg/en/flyers/lavender-infographic.pdf",
+      "hero": "https://images.unsplash.com/photo-1636396279461-f875646332d9?ixid=M3w4OTc5ODF8MHwxfHNlYXJjaHwxfHxMYXZlbmRlcnxlbnwwfDJ8fHwxNzczNzk3ODY2fDA&ixlib=rb-4.1.0?w=500&h=500&fit=crop&crop=entropy&auto=format&ixlib=rb-4.1.0&q=80"
     },
-    "lastUpdated": "2026-01-29"
+    "lastUpdated": "2026-01-29",
+    "name_CN": "薰衣草 (Xūn Yī Cǎo)",
+    "tcm": {
+      "nature": "Cool",
+      "flavor": [
+        "Pungent",
+        "Bitter"
+      ],
+      "meridians": [
+        "HT",
+        "LV",
+        "PC"
+      ],
+      "primaryUse": "Calms Shen, clears heat, moves Qi",
+      "atomicUse": [
+        "promotes restful sleep",
+        "eases feelings of tension and irritability",
+        "supports comfortable breathing",
+        "soothes occasional skin discomfort",
+        "helps maintain calm focus"
+      ],
+      "description": "Lavender essential oil primarily enters the Heart and Liver meridians to calm the Shen and clear heat. Its pungent and bitter properties help move Qi, particularly in the chest and upper burner, while its cooling nature addresses heat patterns.",
+      "cautions": [
+        "Use with caution in cases of pronounced Qi deficiency or cold patterns",
+        "May be too cooling for those with Spleen Yang deficiency",
+        "Dilute appropriately for topical use to avoid skin sensitivity"
+      ]
+    },
+    "tcmReferences": {
+      "sourceName": "Aromatica, Volume 2: A Clinical Guide to Essential Oil Therapeutics. Principles and Profiles by Peter Holmes",
+      "url": null,
+      "secondarySource": "alchemicabotanica.com",
+      "hero": null
+    },
+    "tcmDisclaimer": "Traditional Chinese Medicine perspective only. Not evaluated by doTERRA or any health authority. For educational purposes."
   }
 ]
